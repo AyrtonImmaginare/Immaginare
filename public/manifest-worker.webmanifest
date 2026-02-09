@@ -1,0 +1,12 @@
+{
+  "name": "Pracownicy Trabajador",
+  "short_name": "Trabajador",
+  "start_url": "/worker",
+  "scope": "/worker/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    { "src": "/globe.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
